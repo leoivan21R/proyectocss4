@@ -1,0 +1,138 @@
+.footer {
+  position: relative;
+  background-color: $darkgrey;
+  box-shadow: 0 0 0 100vmax $darkgrey;
+  clip-path: inset(0 -100vmax);
+  padding: 39px 16px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  @include breakpoint(tablet) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 32px 40px;
+  }
+
+  @include breakpoint(desktop) {
+    max-width: 1110px;
+    margin-inline: auto;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 47px 0 92px;
+  }
+
+  @include breakpoint(largedesktop) {
+    max-width: 1110px;
+    margin-inline: auto;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 47px 0 92px;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 16px;
+    right: 16px;
+    height: 1px;
+    background-color: $white;
+
+    @include breakpoint(tablet) {
+      left: 32px;
+      right: 32px;
+    }
+
+    @include breakpoint(desktop) {
+      left: 0;
+      right: 0;
+    }
+
+    @include breakpoint(largedesktop) {
+      left: 0;
+      right: 0;
+    }
+  }
+
+  &__logo,
+  > a:first-of-type img,
+  > img:first-of-type {
+    width: 129px;
+    height: auto;
+    display: block;
+
+    @include breakpoint(tablet) {
+      width: 172px;
+    }
+
+    @include breakpoint(desktop) {
+      width: 172px;
+    }
+
+    @include breakpoint(largedesktop) {
+      width: 172px;
+    }
+  }
+
+  &__socials,
+  .socials,
+  ul,
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    @include breakpoint(tablet) {
+      gap: 32px;
+    }
+
+    @include breakpoint(desktop) {
+      gap: 32px;
+    }
+
+    @include breakpoint(largedesktop) {
+      gap: 32px;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+
+      &:hover img {
+        filter: brightness(0) saturate(100%) invert(82%) sepia(36%)
+          saturate(653%) hue-rotate(93deg) brightness(93%) contrast(91%);
+      }
+    }
+
+    img {
+      width: 20px;
+      height: 20px;
+      object-fit: contain;
+      display: block;
+      transition: filter 0.2s ease;
+
+      @include breakpoint(tablet) {
+        width: 24px;
+        height: 24px;
+      }
+
+      @include breakpoint(desktop) {
+        width: 24px;
+        height: 24px;
+      }
+
+      @include breakpoint(largedesktop) {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+}

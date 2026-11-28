@@ -1,29 +1,271 @@
 <!doctype html>
 <html class="no-js" lang="">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CSS Proyectos XX - Nombre del proyecto</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <meta name="description" content="" />
 
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CSS Proyectos XX - Nombre del proyecto</title>
-  <link rel="stylesheet" href="css/style.css">
-  <meta name="description" content="">
+    <meta property="og:title" content="" />
+    <meta property="og:type" content="" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="" />
 
-  <meta property="og:title" content="">
-  <meta property="og:type" content="">
-  <meta property="og:url" content="">
-  <meta property="og:image" content="">
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon.png" />
 
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#fafafa">
-</head>
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#fafafa" />
+  </head>
 
-<body>
+  <body>
+    <div class="container">
+      <!-- HEADER / HERO -->
+      <header class="hero">
+        <nav class="hero__nav">
+          <a class="hero__logo" href="#">
+            <img src="img/adamkeyes logo.svg" alt="adamkeyes" />
+          </a>
+          <img
+            src="img/redesSociales.svg"
+            alt="Iconos de redes sociales"
+            class="hero__redesSociales"
+          />
+        </nav>
 
+        <img
+          src="img/adamphoto.svg"
+          alt="Adam Keyes portrait"
+          class="hero__photo"
+        />
 
-</body>
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Nice to <br class="hero__break" />
+            meet you! I’m
+            <span class="hero__highlight">Adam Keyes</span>.
+          </h1>
+          <p class="hero__subtitle">
+            Based in the UK, I’m a front-end developer passionate about building
+            accessible web apps that users love.
+          </p>
+          <a href="#contact" class="btn">CONTACT ME</a>
+        </div>
+      </header>
 
+      <main class="main">
+        <!-- SKILLS -->
+        <section class="skills" aria-label="Skills">
+          <div class="skills__item">
+            <h2 class="skills__title">HTML</h2>
+            <p class="skills__experience">4 Years Experience</p>
+          </div>
+          <div class="skills__item">
+            <h2 class="skills__title">CSS</h2>
+            <p class="skills__experience">4 Years Experience</p>
+          </div>
+          <div class="skills__item">
+            <h2 class="skills__title">Javascript</h2>
+            <p class="skills__experience">4 Years Experience</p>
+          </div>
+          <div class="skills__item">
+            <h2 class="skills__title">Accessibility</h2>
+            <p class="skills__experience">4 Years Experience</p>
+          </div>
+          <div class="skills__item">
+            <h2 class="skills__title">React</h2>
+            <p class="skills__experience">3 Years Experience</p>
+          </div>
+          <div class="skills__item">
+            <h2 class="skills__title">Sass</h2>
+            <p class="skills__experience">3 Years Experience</p>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects">
+          <div class="projects__header">
+            <h2 class="projects__title">Projects</h2>
+            <a href="#contact" class="projects__btn">CONTACT ME</a>
+          </div>
+
+          <div class="projects__grid">
+            <article class="projects__grid-item">
+              <img
+                class="projects__grid-img"
+                src="img/designPortfolio.svg"
+                alt="Design Portfolio preview"
+              />
+              <h3 class="projects__grid-title">DESIGN PORTFOLIO</h3>
+              <div class="projects__grid-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="projects__grid-links">
+                <a class="projects__grid-btn" href="#">VIEW PROJECT</a>
+                <a class="projects__grid-btn" href="#">VIEW CODE</a>
+              </div>
+            </article>
+
+            <article class="projects__grid-item">
+              <img
+                class="projects__grid-img"
+                src="img/elearningLandingPage.svg"
+                alt="E-Learning Landing Page preview"
+              />
+              <h3 class="projects__grid-title">E-LEARNING LANDING PAGE</h3>
+              <div class="projects__grid-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+              </div>
+              <div class="projects__grid-links">
+                <a class="projects__grid-btn" href="#">VIEW PROJECT</a>
+                <a class="projects__grid-btn" href="#">VIEW CODE</a>
+              </div>
+            </article>
+
+            <article class="projects__grid-item">
+              <img
+                src="img/todoWebApp.svg"
+                alt="Todo Web App preview"
+                class="projects__grid-img"
+              />
+              <h3 class="projects__grid-title">TODO WEB APP</h3>
+              <div class="projects__grid-tags">
+                <span class="projects__grid-tag">HTML</span>
+                <span class="projects__grid-tag">CSS</span>
+                <span class="projects__grid-tag">JAVASCRIPT</span>
+              </div>
+              <div class="projects__grid-links">
+                <a href="#" class="projects__grid-btn">VIEW PROJECT</a>
+                <a href="#" class="projects__grid-btn">VIEW CODE</a>
+              </div>
+            </article>
+
+            <article class="projects__grid-item">
+              <img
+                src="img/entertainmentWebApp.svg"
+                alt="Entertainment Web App preview"
+                class="projects__grid-img"
+              />
+              <h3 class="projects__grid-title">ENTERTAINMENT WEB APP</h3>
+              <div class="projects__grid-tags">
+                <span class="projects__grid-tag">HTML</span>
+                <span class="projects__grid-tag">CSS</span>
+                <span class="projects__grid-tag">JAVASCRIPT</span>
+              </div>
+              <div class="projects__grid-links">
+                <a href="#" class="projects__grid-btn">VIEW PROJECT</a>
+                <a href="#" class="projects__grid-btn">VIEW CODE</a>
+              </div>
+            </article>
+
+            <article class="projects__grid-item">
+              <img
+                src="img/memoryGame.svg"
+                alt="Memory Game preview"
+                class="projects__grid-img"
+              />
+              <h3 class="projects__grid-title">MEMORY GAME</h3>
+              <div class="projects__grid-tags">
+                <span class="projects__grid-tag">HTML</span>
+                <span class="projects__grid-tag">CSS</span>
+                <span class="projects__grid-tag">JAVASCRIPT</span>
+              </div>
+              <div class="projects__grid-links">
+                <a href="#" class="projects__grid-btn">VIEW PROJECT</a>
+                <a href="#" class="projects__grid-btn">VIEW CODE</a>
+              </div>
+            </article>
+
+            <article class="projects__grid-item">
+              <img
+                src="img/artGallery.svg"
+                alt="Art Gallery Showcase preview"
+                class="projects__grid-img"
+              />
+              <h3 class="projects__grid-title">ART GALLERY SHOWCASE</h3>
+              <div class="projects__grid-tags">
+                <span class="projects__grid-tag">HTML</span>
+                <span class="projects__grid-tag">CSS</span>
+                <span class="projects__grid-tag">JAVASCRIPT</span>
+              </div>
+              <div class="projects__grid-links">
+                <a href="#" class="projects__grid-btn">VIEW PROJECT</a>
+                <a href="#" class="projects__grid-btn">VIEW CODE</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <div class="bottom-wrapper">
+        <section class="contact" id="contact">
+          <div class="contact__info">
+            <h2 class="contact__title">Contact</h2>
+            <p class="contact__subtitle">
+              I would love to hear about your project and how I could help.
+              Please fill in the form, and I’ll get back to you as soon as
+              possible.
+            </p>
+          </div>
+
+          <form class="contact__form" novalidate>
+            <div class="contact__field">
+              <input
+                type="text"
+                class="contact__input"
+                placeholder="NAME"
+                required
+              />
+            </div>
+
+            <div class="contact__field">
+              <input
+                type="email"
+                class="contact__input"
+                placeholder="EMAIL"
+                required
+              />
+              <span class="contact__error-icon" aria-hidden="true">!</span>
+              <span class="contact__error-msg">Sorry, invalid format here</span>
+            </div>
+
+            <div class="contact__field">
+              <textarea
+                class="contact__textarea"
+                placeholder="MESSAGE"
+                rows="4"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn contact__submit">
+              SEND MESSAGE
+            </button>
+          </form>
+        </section>
+
+        <footer class="footer">
+          <a class="footer__logo" href="#">
+            <img src="img/adamkeyes logo.svg" alt="adamkeyes" />
+          </a>
+          <img
+            src="img/redesSociales.svg"
+            alt="Iconos de redes sociales"
+            class="footer__redesSocialesF"
+          />
+        </footer>
+      </div>
+    </div>
+  </body>
 </html>

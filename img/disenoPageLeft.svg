@@ -1,0 +1,24 @@
+<svg width="188" height="129" viewBox="0 0 188 129" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.25">
+<mask id="stroke0_5400_1277" fill="white">
+<path d="M188 40C188 62.0914 69.3555 80 -77 80C-223.355 80 -342 62.0914 -342 40C-342 17.9086 -223.355 0 -77 0C69.3555 0 188 17.9086 188 40Z"/>
+</mask>
+<ellipse cx="-77" cy="40" rx="265" ry="40" stroke-width="2" stroke="white" mask="url(#stroke0_5400_1277)"/>
+<mask id="stroke1_5400_1277" fill="white">
+<path d="M188 52C188 74.0914 69.3555 92 -77 92C-223.355 92 -342 74.0914 -342 52C-342 29.9086 -223.355 12 -77 12C69.3555 12 188 29.9086 188 52Z"/>
+</mask>
+<ellipse cx="-77" cy="52" rx="265" ry="40" stroke-width="2" stroke="white" mask="url(#stroke1_5400_1277)"/>
+<mask id="stroke2_5400_1277" fill="white">
+<path d="M188 65C188 87.0914 69.3555 105 -77 105C-223.355 105 -342 87.0914 -342 65C-342 42.9086 -223.355 25 -77 25C69.3555 25 188 42.9086 188 65Z"/>
+</mask>
+<ellipse cx="-77" cy="65" rx="265" ry="40" stroke-width="2" stroke="white" mask="url(#stroke2_5400_1277)"/>
+<mask id="stroke3_5400_1277" fill="white">
+<path d="M188 77C188 99.0914 69.3555 117 -77 117C-223.355 117 -342 99.0914 -342 77C-342 54.9086 -223.355 37 -77 37C69.3555 37 188 54.9086 188 77Z"/>
+</mask>
+<ellipse cx="-77" cy="77" rx="265" ry="40" stroke-width="2" stroke="white" mask="url(#stroke3_5400_1277)"/>
+<mask id="stroke4_5400_1277" fill="white">
+<path d="M188 89C188 111.091 69.3555 129 -77 129C-223.355 129 -342 111.091 -342 89C-342 66.9086 -223.355 49 -77 49C69.3555 49 188 66.9086 188 89Z"/>
+</mask>
+<ellipse cx="-77" cy="89" rx="265" ry="40" stroke-width="2" stroke="white" mask="url(#stroke4_5400_1277)"/>
+</g>
+</svg>

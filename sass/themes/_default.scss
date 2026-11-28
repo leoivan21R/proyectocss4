@@ -1,7 +1,51 @@
-html * {
-    font-family: $roboto-font;
-}
- 
+html,
 body {
-    overflow-x: hidden;
-} 
+  width: 100%;
+  max-width: none !important;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  font-family: $primary-font;
+  background-color: $black;
+  color: $white;
+}
+
+main,
+.container {
+  width: 100%;
+  max-width: 1110px;
+  margin-inline: auto;
+  overflow: visible;
+}
+
+.bottom-wrapper {
+  width: 100%;
+  background-color: $darkgrey;
+  margin-top: 60px;
+  overflow: hidden;
+
+  @include breakpoint(tablet) {
+    margin-top: 100px;
+  }
+
+  @include breakpoint(desktop) {
+    margin-top: 139px;
+  }
+
+  @include breakpoint(largedesktop) {
+    margin-top: 139px;
+  }
+}
